@@ -1,0 +1,15 @@
+.card p {
+  background-color: blue;
+}
+
+.card > p {
+  color: red;
+}
+
+h2 + p {
+  font-weight: bold;
+}
+
+h2 ~ p {
+  background-color: green;
+}

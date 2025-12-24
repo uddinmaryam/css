@@ -2,9 +2,8 @@
   background: rgb(236, 52, 52);
 }
 
-h1 {
-  color: white;
-  font-family: "Sansation", sans-serif;
+h1 + p {
+  font-weight: bold;
 }
 
 .section-title {
@@ -13,6 +12,9 @@ h1 {
 }
 
 #product-overview h1 {
-    color: white;
-    font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+div > p {
+  color: red;
 }
